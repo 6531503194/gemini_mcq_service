@@ -1,0 +1,16 @@
+{
+    "user_attempts": [
+        {
+        "question": "What is the difference between stack and queue?",
+        "user_answer": "A stack is FIFO and queue is LIFO.",
+        "correct_answer": "A stack is LIFO and queue is FIFO.",
+        "is_correct": false
+        },
+        {
+        "question": "What is the time complexity of binary search?",
+        "user_answer": "O(log n)",
+        "correct_answer": "O(log n)",
+        "is_correct": true
+        }
+    ]
+}
